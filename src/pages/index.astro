@@ -1,0 +1,57 @@
+---
+import Form from "../components/Form.astro";
+import Footer from "../components/Footer.astro";
+import NavBar from "../components/NavBar.astro";
+import Perfil from "../components/Perfil.astro";
+import QuienesSomos from "../components/QuienesSomos.astro";
+import Banner from "../components/Banner.astro";
+import Layout from "../layouts/Layout.astro";
+import Services from "../components/Services.astro";
+import Perfiles from "../components/Perfiles.astro";
+import Whatsapp from "../components/Whatsapp.astro";
+import Video from "../components/Video.astro";
+import QuienesSomos2 from "../components/QuienesSomos2.astro";
+---
+
+<Layout title="IntegraDent">
+  <NavBar />
+
+  <section id="home">
+    <Banner />
+  </section>
+  <Perfil />
+  <section id="perfiles">
+    <Perfiles />
+  </section>
+
+  <QuienesSomos2 />
+  <div id="servicios">
+    <Services />
+  </div>
+  <Form />
+
+  <Video />
+ 
+  <iframe
+    src="https://link.klanet.tools/widget/form/w1D2CABv7ZZM2mfuaxET"
+    style="display:none;width:100%;height:100%;border:none;border-radius:3px"
+    id="popup-w1D2CABv7ZZM2mfuaxET" 
+    data-layout="{'id':'POPUP'}"
+    data-trigger-type="alwaysShow"
+    data-trigger-value=""
+    data-activation-type="alwaysActivated"
+    data-activation-value=""
+    data-deactivation-type="neverDeactivate"
+    data-deactivation-value=""
+    data-form-name="Form 0"
+    data-height="380"
+    data-layout-iframe-id="popup-w1D2CABv7ZZM2mfuaxET"
+    data-form-id="w1D2CABv7ZZM2mfuaxET"
+    title="Form 0"
+        >
+</iframe>
+<script src="https://link.klanet.tools/js/form_embed.js"></script>
+
+  <Whatsapp />
+  <Footer />
+</Layout>
